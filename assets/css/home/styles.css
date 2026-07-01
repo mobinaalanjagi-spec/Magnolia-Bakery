@@ -1,0 +1,73 @@
+@import url(./settings.css);
+/* @import url(./desktop/desktop.css)only screen and (max-width:2000px) and (min-width:992px);
+@import url(./tablet/tablet.css)only screen and (max-width:991px) and (min-width:768px);
+@import url(./mobile/mobile.css)only screen and (max-width:767px) and (min-width:430px); */
+
+
+body{
+    background-color:#fffaf5;
+}
+
+.navbar{
+    padding:20px 0;
+}
+
+.navbar-brand{
+    color:#5d8a72;
+    font-size:30px;
+}
+
+.nav-link{
+    color:#333;
+    font-weight:500;
+}
+
+.nav-link:hover{
+    color:#5d8a72;
+}
+
+h1{
+    color:#4f7b65;
+}
+
+.btn-success{
+    background:#4f7b65;
+    border:none;
+}
+
+.btn-success:hover{
+    background:#3f6452;
+}
+
+.card img{
+    height:250px;
+    object-fit:cover;
+}
+
+.card{
+    border-radius:15px;
+}
+
+
+.card{
+    border: none;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+}
+
+.card img{
+    border-radius: 15px 15px 0 0;
+}
+
+
+.form-control{
+    border-radius:10px;
+}
+
+textarea{
+    resize:none;
+}
